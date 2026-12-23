@@ -582,6 +582,7 @@ def screen(
             channels=config.llm_channels,
             timeout_sec=config.llm_timeout_sec,
             max_tokens=config.llm_max_tokens,
+            reasoning_effort=config.llm_reasoning_effort or None,
             degradation=llm_prompt_degradation,
         )
         degradation.extend(llm_prompt_degradation)

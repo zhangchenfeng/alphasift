@@ -229,6 +229,7 @@ class Config:
     llm_context_max_chars: int = 4000
     llm_timeout_sec: float = 60.0
     llm_max_tokens: int = DEFAULT_LLM_MAX_TOKENS
+    llm_reasoning_effort: str = ""
 
     # Snapshot data source priority
     snapshot_source_priority: list[str] = field(
@@ -429,6 +430,7 @@ class Config:
             llm_context_max_chars=max(500, _parse_int_env("LLM_CONTEXT_MAX_CHARS", 4000)),
             llm_timeout_sec=max(1.0, _parse_float_env("LLM_TIMEOUT_SEC", 60.0)),
             llm_max_tokens=max(1, _parse_int_env("LLM_MAX_TOKENS", DEFAULT_LLM_MAX_TOKENS)),
+            llm_reasoning_effort=_clean_env("LLM_REASONING_EFFORT"),
             snapshot_source_priority=_resolve_snapshot_source_priority(),
             fallback_snapshot_path=fallback_snapshot_path,
             source_health_path=_resolve_source_health_path(data_dir),

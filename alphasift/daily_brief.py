@@ -671,7 +671,7 @@ def generate_ai_daily_brief(
                 channels=config.llm_channels,
                 timeout_sec=eff_timeout,
                 max_tokens=brief_max_tokens,
-                reasoning_effort="low",
+                reasoning_effort=getattr(config, "llm_reasoning_effort", "") or "low",
                 validator=_parse_brief_json,
             )
             parsed = _parse_brief_json(raw_text)

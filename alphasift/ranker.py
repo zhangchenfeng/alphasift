@@ -177,6 +177,7 @@ def rank_candidates(
     timeout_sec: float = 60.0,
     max_prompt_chars: int | None = _DEFAULT_RANKING_PROMPT_MAX_CHARS,
     max_tokens: int | None = DEFAULT_LLM_MAX_TOKENS,
+    reasoning_effort: str | None = None,
 ) -> list[Pick]:
     """Use LLM to re-rank candidates and add ranking_reason / risk_summary.
 
@@ -200,6 +201,7 @@ def rank_candidates(
         timeout_sec=timeout_sec,
         max_prompt_chars=max_prompt_chars,
         max_tokens=max_tokens,
+        reasoning_effort=reasoning_effort,
     ).picks
 
 
@@ -277,6 +279,7 @@ def rank_candidates_with_metadata(
     degradation: list[str] | None = None,
     max_tokens: int | None = DEFAULT_LLM_MAX_TOKENS,
     candidate_context_rows: list[dict[str, object]] | None = None,
+    reasoning_effort: str | None = None,
 ) -> LLMRankingResult:
     """Use LLM to re-rank candidates and return global research metadata."""
     if not candidates:
@@ -325,6 +328,7 @@ def rank_candidates_with_metadata(
                 timeout_sec=eff_timeout_sec,
                 max_tokens=max_tokens,
                 degradation=degradation,
+                reasoning_effort=reasoning_effort,
             )
             parsed = _parse_ranking_response_detail(
                 response,
@@ -835,6 +839,7 @@ def _call_llm(
     channels: list[dict[str, object]] | None = None,
     timeout_sec: float = 60.0,
     max_tokens: int | None = DEFAULT_LLM_MAX_TOKENS,
+    reasoning_effort: str | None = None,
     degradation: list[str] | None = None,
 ) -> str:
     """Try configured OpenAI-compatible endpoints for one LLM prompt."""
@@ -850,6 +855,7 @@ def _call_llm(
         channels=channels,
         timeout_sec=timeout_sec,
         max_tokens=max_tokens,
+        reasoning_effort=reasoning_effort,
         degradation=degradation,
     )
     return text

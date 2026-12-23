@@ -258,7 +258,7 @@ def supports_reasoning_effort(attempt: LLMAttempt) -> bool:
     model_l = str(attempt.model or "").lower()
     if "generativelanguage.googleapis.com" in url_l and ("gemini-2.5" in model_l or "gemini-3" in model_l):
         return True
-    return model_l.startswith(("o1", "o3", "o4", "gpt-5"))
+    return model_l.startswith(("o1", "o3", "o4", "gpt-5", "gpt-6"))
 
 
 def complete(

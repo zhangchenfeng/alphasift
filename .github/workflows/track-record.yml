@@ -72,6 +72,7 @@ jobs:
       ALPHASIFT_NOTIFY_STATE_PATH: ${{ github.workspace }}/state/notify_state.json
       OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
       LLM_MODEL: ${{ vars.LLM_MODEL }}
+      LLM_REASONING_EFFORT: ${{ vars.LLM_REASONING_EFFORT }}
       LLM_FALLBACK_MODELS: ${{ vars.LLM_FALLBACK_MODELS }}
       LLM_CHANNELS: ${{ vars.LLM_CHANNELS }}
       LLM_PRIMARY_PROTOCOL: ${{ vars.LLM_PRIMARY_PROTOCOL || 'openai' }}
