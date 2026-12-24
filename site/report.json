@@ -3,12 +3,12 @@
   "object": "DailyReport",
   "trade_date": "2026-12-24",
   "pack_trade_date": "2026-12-24",
-  "expected_trade_date": "2026-12-24",
-  "pack_is_stale": false,
-  "stale_reason": null,
+  "expected_trade_date": "2026-12-25",
+  "pack_is_stale": true,
+  "stale_reason": "pack_trade_date=2026-12-24 < expected_trade_date=2026-12-25",
   "detail_url": "",
   "market": "cn",
-  "generated_at": "2026-12-24T08:27:48.327790+00:00",
+  "generated_at": "2026-12-24T17:36:32.902973+00:00",
   "usage_policy": "cn_only_regime_slice_only",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
@@ -27,63 +27,63 @@
   "strategy_track_stats": {
     "balanced_alpha": {
       "track": "rules",
-      "t5_matched": 130,
-      "t5_avg_excess_pct": 1.81,
-      "t5_beat_rate_pct": 57.7
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 1.61,
+      "t5_beat_rate_pct": 57.0
     },
     "blue_chip_income": {
       "track": "rules",
-      "t5_matched": 130,
-      "t5_avg_excess_pct": -0.07,
-      "t5_beat_rate_pct": 53.1
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 0.02,
+      "t5_beat_rate_pct": 54.1
     },
     "capital_heat": {
       "track": "rules",
-      "t5_matched": 130,
-      "t5_avg_excess_pct": -0.46,
-      "t5_beat_rate_pct": 48.5
+      "t5_matched": 135,
+      "t5_avg_excess_pct": -0.79,
+      "t5_beat_rate_pct": 47.4
     },
     "dual_low": {
       "track": "rules",
-      "t5_matched": 130,
-      "t5_avg_excess_pct": 1.38,
-      "t5_beat_rate_pct": 66.1
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 1.45,
+      "t5_beat_rate_pct": 67.4
     },
     "low_volatility_quality": {
       "track": "rules",
-      "t5_matched": 130,
-      "t5_avg_excess_pct": 0.95,
-      "t5_beat_rate_pct": 61.5
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 1.01,
+      "t5_beat_rate_pct": 62.2
     },
     "momentum_quality": {
       "track": "rules",
-      "t5_matched": 130,
-      "t5_avg_excess_pct": 0.7,
-      "t5_beat_rate_pct": 56.1
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 0.74,
+      "t5_beat_rate_pct": 55.6
     },
     "oversold_reversal": {
       "track": "rules",
-      "t5_matched": 130,
-      "t5_avg_excess_pct": 0.0,
-      "t5_beat_rate_pct": 48.5
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 0.06,
+      "t5_beat_rate_pct": 48.9
     },
     "quality_value": {
       "track": "rules",
-      "t5_matched": 130,
-      "t5_avg_excess_pct": 1.28,
-      "t5_beat_rate_pct": 60.0
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 1.4,
+      "t5_beat_rate_pct": 60.7
     },
     "shrink_pullback": {
       "track": "rules",
-      "t5_matched": 129,
-      "t5_avg_excess_pct": 0.13,
-      "t5_beat_rate_pct": 54.3
+      "t5_matched": 134,
+      "t5_avg_excess_pct": 0.19,
+      "t5_beat_rate_pct": 55.2
     },
     "volume_breakout": {
       "track": "rules",
-      "t5_matched": 62,
-      "t5_avg_excess_pct": -1.97,
-      "t5_beat_rate_pct": 37.1
+      "t5_matched": 67,
+      "t5_avg_excess_pct": -1.75,
+      "t5_beat_rate_pct": 37.3
     }
   },
   "market_regime": {
@@ -332,6 +332,118 @@
           "risk_level": "low",
           "risk_flags": [],
           "ranking_reason": "超跌反转+活跃度因子靠前",
+          "announcement_risk_flags": []
+        }
+      ]
+    },
+    {
+      "run_id": "011fabb76045-ai",
+      "strategy": "blue_chip_income",
+      "display_name": "蓝筹收益质量",
+      "market": "cn",
+      "track": "ai",
+      "llm_ranked": true,
+      "llm_market_view": "候选池偏低估值大金融与高股息，整体成交充足但当日相对弱势，宜偏防守排序。",
+      "created_at": "2026-12-24T17:27:20.154757+00:00",
+      "pick_count": 5,
+      "degradation": [
+        "Candidate context collected rows=15",
+        "Candidate context row errors: fund_flow: provider cooldown active (skipped 15 candidates)",
+        "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=0/0 announcements=14/14"
+      ],
+      "picks": [
+        {
+          "rank": 1,
+          "code": "601939",
+          "name": "建设银行",
+          "industry": "银行",
+          "price": 11.6,
+          "pe_ratio": 8.5,
+          "pb_ratio": 0.83,
+          "market_cap_yi": 30345.6,
+          "final_score": 83.65,
+          "screen_score": 81.09,
+          "change_pct": -0.94,
+          "risk_level": "low",
+          "risk_flags": [
+            "资金冷却"
+          ],
+          "ranking_reason": "流动性和市值因子均100，PE8.53且近期公告未见明显利空。",
+          "announcement_risk_flags": []
+        },
+        {
+          "rank": 2,
+          "code": "601328",
+          "name": "交通银行",
+          "industry": "银行",
+          "price": 8.75,
+          "pe_ratio": 7.7,
+          "pb_ratio": 0.65,
+          "market_cap_yi": 7731.8,
+          "final_score": 78.64,
+          "screen_score": 78.06,
+          "change_pct": -0.34,
+          "risk_level": "low",
+          "risk_flags": [
+            "高管变动",
+            "portfolio_sector_concentration:金融"
+          ],
+          "ranking_reason": "市值因子94.5、PE7.74，近期分红派息强化股东回报逻辑。",
+          "announcement_risk_flags": []
+        },
+        {
+          "rank": 3,
+          "code": "601919",
+          "name": "中远海控",
+          "industry": "港口航运",
+          "price": 18.38,
+          "pe_ratio": 8.1,
+          "pb_ratio": 1.15,
+          "market_cap_yi": 2797.1,
+          "final_score": 78.48,
+          "screen_score": 76.63,
+          "change_pct": 0.0,
+          "risk_level": "low",
+          "risk_flags": [
+            "周期波动"
+          ],
+          "ranking_reason": "稳定性78居首，PE8.12且有子公司113亿元合同事件。",
+          "announcement_risk_flags": []
+        },
+        {
+          "rank": 4,
+          "code": "000651",
+          "name": "格力电器",
+          "industry": "白色家电",
+          "price": 39.12,
+          "pe_ratio": 8.8,
+          "pb_ratio": 1.46,
+          "market_cap_yi": 2191.3,
+          "final_score": 77.41,
+          "screen_score": 73.52,
+          "change_pct": -0.96,
+          "risk_level": "low",
+          "risk_flags": [],
+          "ranking_reason": "流动性96.4、PE8.83，并有股份回购进展公告。",
+          "announcement_risk_flags": []
+        },
+        {
+          "rank": 5,
+          "code": "600938",
+          "name": "中国海油",
+          "industry": "石油天然气",
+          "price": 30.43,
+          "pe_ratio": 10.4,
+          "pb_ratio": 1.71,
+          "market_cap_yi": 14463.4,
+          "final_score": 72.33,
+          "screen_score": 66.89,
+          "change_pct": -1.3,
+          "risk_level": "low",
+          "risk_flags": [
+            "油价波动"
+          ],
+          "ranking_reason": "市值因子96.4，且输入事件标签显示回购增持。",
           "announcement_risk_flags": []
         }
       ]
@@ -951,6 +1063,123 @@
       ]
     },
     {
+      "run_id": "8a9b9e5f0bba-ai",
+      "strategy": "quality_value",
+      "display_name": "稳健价值",
+      "market": "cn",
+      "track": "ai",
+      "llm_ranked": true,
+      "llm_market_view": "候选池流动性与稳定性较好但多数RSI偏热，宜重估值、事件质量并回避明确治理红旗。",
+      "created_at": "2026-12-24T17:33:42.185067+00:00",
+      "pick_count": 5,
+      "degradation": [
+        "Candidate context collected rows=15",
+        "Candidate context row errors: fund_flow: provider cooldown active (skipped 14 candidates)",
+        "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=3/3 announcements=14/14"
+      ],
+      "picks": [
+        {
+          "rank": 1,
+          "code": "000951",
+          "name": "中国重汽",
+          "industry": "汽车",
+          "price": 20.96,
+          "pe_ratio": 11.9,
+          "pb_ratio": 1.44,
+          "market_cap_yi": 245.0,
+          "final_score": 80.26,
+          "screen_score": 75.93,
+          "change_pct": 0.29,
+          "risk_level": "low",
+          "risk_flags": [
+            "rsi_overbought",
+            "RSI偏热"
+          ],
+          "ranking_reason": "PE约11.9倍、价值88.9，60日仅涨6.4%，性价比突出。",
+          "announcement_risk_flags": []
+        },
+        {
+          "rank": 2,
+          "code": "600428",
+          "name": "中远海特",
+          "industry": "港口航运",
+          "price": 13.4,
+          "pe_ratio": 12.0,
+          "pb_ratio": 2.03,
+          "market_cap_yi": 367.7,
+          "final_score": 78.07,
+          "screen_score": 78.12,
+          "change_pct": -0.22,
+          "risk_level": "low",
+          "risk_flags": [
+            "rsi_overbought",
+            "资本开支"
+          ],
+          "ranking_reason": "PE约12倍且拟建9艘汽车船，价值与稳定因子均较强。",
+          "announcement_risk_flags": []
+        },
+        {
+          "rank": 3,
+          "code": "600060",
+          "name": "海信视像",
+          "industry": "视听器材",
+          "price": 30.79,
+          "pe_ratio": 15.1,
+          "pb_ratio": 1.81,
+          "market_cap_yi": 401.8,
+          "final_score": 77.57,
+          "screen_score": 75.95,
+          "change_pct": 0.42,
+          "risk_level": "low",
+          "risk_flags": [
+            "rsi_overbought",
+            "历史新高"
+          ],
+          "ranking_reason": "PE约15倍、稳定性80.9，成交充足且20日盘整12天。",
+          "announcement_risk_flags": []
+        },
+        {
+          "rank": 4,
+          "code": "600267",
+          "name": "海正药业",
+          "industry": "化学制药",
+          "price": 12.63,
+          "pe_ratio": 12.2,
+          "pb_ratio": 1.57,
+          "market_cap_yi": 149.1,
+          "final_score": 74.61,
+          "screen_score": 69.52,
+          "change_pct": 0.32,
+          "risk_level": "low",
+          "risk_flags": [
+            "历史监管"
+          ],
+          "ranking_reason": "PE约12.2倍、价值83.2，且12月披露独家授权合作进展。",
+          "announcement_risk_flags": []
+        },
+        {
+          "rank": 5,
+          "code": "600256",
+          "name": "广汇能源",
+          "industry": "煤炭",
+          "price": 8.35,
+          "pe_ratio": 17.2,
+          "pb_ratio": 2.02,
+          "market_cap_yi": 533.7,
+          "final_score": 72.38,
+          "screen_score": 78.63,
+          "change_pct": 0.0,
+          "risk_level": "low",
+          "risk_flags": [
+            "rsi_overbought",
+            "大额担保"
+          ],
+          "ranking_reason": "稳定82.5、容量98，但当日主力净流出约4380万元。",
+          "announcement_risk_flags": []
+        }
+      ]
+    },
+    {
       "run_id": "335fac3a55db",
       "strategy": "shrink_pullback",
       "display_name": "缩量回踩",
@@ -1289,6 +1518,64 @@
     }
   ],
   "ai_highlights": [
+    {
+      "strategy": "blue_chip_income",
+      "run_id": "011fabb76045-ai",
+      "rules_pick_count": 5,
+      "ai_pick_count": 5,
+      "overlap_pct": 42.9,
+      "added_by_ai": [
+        {
+          "code": "601328",
+          "name": "交通银行",
+          "final_score": 78.64,
+          "ranking_reason": "市值因子94.5、PE7.74，近期分红派息强化股东回报逻辑。"
+        },
+        {
+          "code": "600938",
+          "name": "中国海油",
+          "final_score": 72.33,
+          "ranking_reason": "市值因子96.4，且输入事件标签显示回购增持。"
+        }
+      ],
+      "dropped_by_ai": [
+        {
+          "code": "000001",
+          "name": "平安银行"
+        },
+        {
+          "code": "601600",
+          "name": "中国铝业"
+        }
+      ],
+      "llm_market_view": "候选池偏低估值大金融与高股息，整体成交充足但当日相对弱势，宜偏防守排序。",
+      "llm_selection_logic": "优先市值容量、稳定成交与低估值，并以回购分红订单等事件加分、异常公告降权。",
+      "llm_portfolio_risk": "银行与金融权重过高，主要共振风险来自利率、信用周期及金融板块整体资金冷却。"
+    },
+    {
+      "strategy": "quality_value",
+      "run_id": "8a9b9e5f0bba-ai",
+      "rules_pick_count": 5,
+      "ai_pick_count": 5,
+      "overlap_pct": 66.7,
+      "added_by_ai": [
+        {
+          "code": "600267",
+          "name": "海正药业",
+          "final_score": 74.61,
+          "ranking_reason": "PE约12.2倍、价值83.2，且12月披露独家授权合作进展。"
+        }
+      ],
+      "dropped_by_ai": [
+        {
+          "code": "601156",
+          "name": "东航物流"
+        }
+      ],
+      "llm_market_view": "候选池流动性与稳定性较好但多数RSI偏热，宜重估值、事件质量并回避明确治理红旗。",
+      "llm_selection_logic": "优先低估值与稳定成交，其次奖励合同回购催化，并对监管、冻结及诉讼不确定性降权。",
+      "llm_portfolio_risk": "汽车及周期制造占比较高，且多股60日已上涨，需防板块共振回撤。"
+    },
     {
       "strategy": "volume_breakout",
       "run_id": "117af6825cfa-ai",
@@ -8723,6 +9010,48 @@
         "recency": "mid",
         "consensus_count": 2
       },
+      "601328": {
+        "code": "601328",
+        "name": "交通银行",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "分红融资"
+        ],
+        "announcement_summary": "2026-12-10 交通银行执行董事、副行长离任公告 | 2026-12-07 交通银行2026年半年度A股分红派息实施公告 | 2026-12-02 交通银行H股公告",
+        "matched_announcement": "交通银行执行董事、副行长离任公告",
+        "announcement_date": "2026-12-10",
+        "days_ago": 14,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "600938": {
+        "code": "600938",
+        "name": "中国海油",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-12-24 中国海洋石油有限公司2026年第九次董事会决议公告 | 2026-12-12 中国海洋石油有限公司关于实际控制人增持公司股份计划实施完毕暨增持结果的公告 | 2026-12-12 北京市金杜律师事务所关于中国海洋石油有限公司实际控制人增持公司股份之法律意见书",
+        "matched_announcement": "中国海洋石油有限公司2026年第九次董事会决议公告",
+        "announcement_date": "2026-12-24",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "600267": {
+        "code": "600267",
+        "name": "海正药业",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "重大合同"
+        ],
+        "announcement_summary": "2026-12-08 浙江海正药业股份有限公司关于签署产品独家授权许可及合作协议的进展公告 | 2026-11-27 北京康达（杭州）律师事务所关于浙江海正药业股份有限公司2026年第五次临时股东会的法律意见书 | 2026-11-27 浙江海正药业股份有限公司2026年第五次临时股东会决议公告",
+        "matched_announcement": "浙江海正药业股份有限公司关于签署产品独家授权许可及合作协议的进展公告",
+        "announcement_date": "2026-12-08",
+        "days_ago": 16,
+        "recency": "mid",
+        "consensus_count": 1
+      },
       "300223": {
         "code": "300223",
         "name": "君正股份",
@@ -8796,6 +9125,18 @@
         "matched_announcement": "关于部分募集资金专户销户的公告",
         "announcement_date": "2026-12-18",
         "days_ago": 6,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "000951": {
+        "code": "000951",
+        "name": "中国重汽",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-23 投资者关系活动记录表 | 2026-12-12 第十届董事会2026年第三次独立董事专门会议决议 | 2026-12-12 关于变更董事的公告",
+        "matched_announcement": "投资者关系活动记录表",
+        "announcement_date": "2026-12-23",
+        "days_ago": 1,
         "recency": "recent",
         "consensus_count": 1
       },
@@ -8894,61 +9235,6 @@
         "days_ago": 1,
         "recency": "recent",
         "consensus_count": 1
-      },
-      "002236": {
-        "code": "002236",
-        "name": "大华股份",
-        "negative_event_flags": [],
-        "announcement_categories": [
-          "重大合同",
-          "诉讼担保"
-        ],
-        "announcement_summary": "2026-12-24 关于转让参股公司部分股权的公告 | 2026-12-23 关于为子公司提供担保的进展公告 | 2026-12-22 关于相关项目中标暨关联交易的公告",
-        "matched_announcement": "关于转让参股公司部分股权的公告",
-        "announcement_date": "2026-12-24",
-        "days_ago": 0,
-        "recency": "recent",
-        "consensus_count": 1
-      },
-      "300017": {
-        "code": "300017",
-        "name": "网宿科技",
-        "negative_event_flags": [],
-        "announcement_categories": [
-          "回购增持"
-        ],
-        "announcement_summary": "2026-12-23 17:46:09 关于回购股份注销完成暨股份变动的公告 | 2026-12-23 17:44:28 关于持股5%以上股东持有权益比例因公司回购股份注销完成被动触及5%整数倍的提示性公告 | 2026-12-23 07:40:28 投资者关系活动记录表",
-        "matched_announcement": "关于回购股份注销完成暨股份变动的公告",
-        "announcement_date": "2026-12-23",
-        "days_ago": 1,
-        "recency": "recent",
-        "consensus_count": 1
-      },
-      "000690": {
-        "code": "000690",
-        "name": "宝新能源",
-        "negative_event_flags": [],
-        "announcement_categories": [
-          "诉讼担保"
-        ],
-        "announcement_summary": "2026-11-19 2026年前三季度权益分派实施公告 | 2026-11-14 关于公司高级管理人员职务调整及聘任财务总监的公告 | 2026-11-14 关于全资子公司为全资子公司提供担保的公告",
-        "matched_announcement": "2026年前三季度权益分派实施公告",
-        "announcement_date": "2026-11-19",
-        "days_ago": 35,
-        "recency": "old",
-        "consensus_count": 1
-      },
-      "600256": {
-        "code": "600256",
-        "name": "广汇能源",
-        "negative_event_flags": [],
-        "announcement_categories": [],
-        "announcement_summary": "2026-12-18 广汇能源股份有限公司2026年第四次临时股东会会议材料 | 2026-12-18 广汇能源股份有限公司2026年前三季度权益分派实施公告 | 2026-12-12 广汇能源股份有限公司关于召开2026年第四次临时股东会的通知",
-        "matched_announcement": "广汇能源股份有限公司2026年第四次临时股东会会议材料",
-        "announcement_date": "2026-12-18",
-        "days_ago": 6,
-        "recency": "recent",
-        "consensus_count": 1
       }
     },
     "flagged_items": [
@@ -8990,44 +9276,44 @@
   "market_news": {
     "items": [
       {
-        "title": "万华化学：烟台产业园乙烯二期装置恢复生产",
-        "summary": "【万华化学：烟台产业园乙烯二期装置恢复生产】万华化学12月24日公告，根据公司于2026年10月9日披露的“万华化学集团股份有限公司烟台产业园乙烯二期装置停产检修公告”（公告编号：临2026-59号），公司烟台产业园120万吨/年乙烯二期装置于2026年10月10日开始停产检修…",
-        "published_at": "12-24 16:23",
+        "title": "纳斯达克中国金龙指数涨幅超3%",
+        "summary": "【纳斯达克中国金龙指数涨幅超3%】纳斯达克中国金龙指数扩大涨幅超3%，热门中概股普涨，亿航涨超14%，禾赛科技涨超6%，富途涨超3%，理想汽车、哔哩哔哩涨超2%，百度、网易、小鹏集团涨超1%。",
+        "published_at": "12-25 00:59",
+        "source": "东方财富7x24",
+        "category": "海外市场"
+      },
+      {
+        "title": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务",
+        "summary": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。",
+        "published_at": "12-25 00:55",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "汇川技术：第一大股东已增持0.05%股份",
-        "summary": "【汇川技术：第一大股东已增持0.05%股份】汇川技术(300124.SZ)公告称，公司第一大股东汇川投资增持计划实施期限过半，截至公告披露日已通过集中竞价方式增持公司股份148.02万股，占总股本0.05%，增持金额约8005.66万元。本次增持后，汇川投资持股比例由17.18…",
-        "published_at": "12-24 16:20",
-        "source": "东方财富7x24",
-        "category": "公司动态"
-      },
-      {
-        "title": "《低空宽带集群通信平台技术要求》团体标准正式发布",
-        "summary": "【《低空宽带集群通信平台技术要求》团体标准正式发布】近日，由中国通号所属低空公司牵头起草的中国交通运输协会团体标准《低空宽带集群通信平台技术要求》（T/CCTAS 383—2026）正式发布。",
-        "published_at": "12-24 16:12",
-        "source": "东方财富7x24",
-        "category": "板块产业"
-      },
-      {
-        "title": "耐普矿机：智利矿用耐磨备件募投项目延期",
-        "summary": "【耐普矿机：智利矿用耐磨备件募投项目延期】12月24日，耐普矿机公告，公司2021年向不特定对象发行可转换公司债券募投项目“智利子公司年产4000吨矿用耐磨备件项目”达到预定可使用状态日期由2026年12月延期至2028年12月。",
-        "published_at": "12-24 16:04",
+        "title": "马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里",
+        "summary": "马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里。",
+        "published_at": "12-25 00:36",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "易点天下：发行H股获中国证监会备案",
-        "summary": "【易点天下：发行H股获中国证监会备案】12月24日，易点天下发布公告称，公司正在进行申请境外发行股份（H股）并在香港联交所主板挂牌上市的相关工作。公司于近日收到中国证监会出具的《关于易点天下网络科技股份有限公司境外发行上市备案通知书》（国合函〔2026〕2996号），公司拟发行…",
-        "published_at": "12-24 15:56",
+        "title": "莫德纳与Recordati宣布丙酸血症mRNA疗法研究取得积极进展",
+        "summary": "【莫德纳与Recordati宣布丙酸血症mRNA疗法研究取得积极进展】莫德纳与Recordati宣布，双方合作开发的mRNA-3927治疗丙酸血症（Propionic Acidemia）的关键性临床研究取得积极结果。研究显示，该疗法总体耐受性良好，极少出现导致治疗受限的副作用。…",
+        "published_at": "12-25 00:11",
         "source": "东方财富7x24",
-        "category": "宏观政策"
+        "category": "市场要闻"
       },
       {
-        "title": "贵绳股份：收到2亿元搬迁补偿款",
-        "summary": "【贵绳股份：收到2亿元搬迁补偿款】贵绳股份(600992.SH)公告称，公司于2026年12月23日收到贵绳房开支付的异地技改整体搬迁项目货币补偿款2亿元。该事项此前已获公司2026年第三次临时股东会审议通过。",
-        "published_at": "12-24 15:52",
+        "title": "一致魔芋：690,064股限售股将于12月29日解禁",
+        "summary": "【一致魔芋：690,064股限售股将于12月29日解禁】一致魔芋公告，本次股权激励计划限制性股票解除限售数量总额为690,064股，占公司总股本0.6697%，可交易时间为2026年12月29日。",
+        "published_at": "12-24 23:57",
+        "source": "东方财富7x24",
+        "category": "市场要闻"
+      },
+      {
+        "title": "菊乐股份：2293.26万股限售股将于12月29日解禁",
+        "summary": "【菊乐股份：2293.26万股限售股将于12月29日解禁】菊乐股份公告，本次股票解除限售数量总额为22,932,621股，占公司总股本21.63%，可交易时间为2026年12月29日。",
+        "published_at": "12-24 23:57",
         "source": "东方财富7x24",
         "category": "市场要闻"
       }
@@ -9056,40 +9342,42 @@
           "published_at": "12-23"
         }
       ],
-      "300223": [
+      "601328": [
         {
-          "title": "财中社 君正股份拟5000万元投资屹唐盛和基金",
-          "published_at": "12-21"
+          "title": "数据宝 大手笔！601328、601988宣布，超500亿元“红包”",
+          "published_at": "12-07"
         },
         {
-          "title": "证券时报网 154家公司获机构调研（附名单）",
-          "published_at": "12-24"
+          "title": "证券时报 大手笔！601328、601988刚刚宣布，超500亿元“红包”",
+          "published_at": "12-06"
         }
       ],
-      "601939": [
+      "600938": [
         {
-          "title": "每日经济新闻 红利低波（H30269.CSI）成分股建设银行（601939.SH）12月11日进行股权登记",
-          "published_at": "12-11"
+          "title": "证券时报网 石油石化行业今日净流入资金4.26亿元，中国海油等5股净流入资金超3000万元",
+          "published_at": "12-23"
         },
         {
-          "title": "财中社 建设银行启动200亿元金融债券申购，2个品种利率区间均为1.30%-1.80%",
-          "published_at": "12-21"
+          "title": "每日经济新闻 6票赞成、0票反对、0票弃权，中国海油：赵春明获委任为高级副总裁，12月23日生效",
+          "published_at": "12-23"
         }
       ],
-      "002028": [
+      "600267": [
         {
-          "title": "澎湃新闻 先进制造与硬科技成上周公募调研焦点，金梓才、刘彦春等多位知名基金经理现身",
-          "published_at": "12-21"
+          "title": "证券时报网 青蒿素概念涨0.69%，主力资金净流入这些股",
+          "published_at": "12-18"
         },
         {
-          "title": "证券时报网 154家公司获机构调研（附名单）",
-          "published_at": "12-24"
+          "title": "证券时报网 海正药业：与艾缇亚签订的《产品独家授权许可及合作协议》终止",
+          "published_at": "12-07"
         }
       ]
     },
     "errors": []
   },
-  "degradation": [],
+  "degradation": [
+    "Stale pack: pack_trade_date=2026-12-24 < expected_trade_date=2026-12-25"
+  ],
   "non_goals": [
     "量化形态观测与回测基准，非投资建议。",
     "Market regime stage is reporting and slice metadata only; never adjusts strategy weights.",
@@ -9140,9 +9428,10 @@
           "稳健价值"
         ],
         "tracks": [
+          "ai",
           "rules"
         ],
-        "avg_final_score": 73.63,
+        "avg_final_score": 74.94,
         "change_pct": 0.42,
         "announcement_risk_flags": [],
         "price": 30.79,
@@ -9158,52 +9447,52 @@
     ],
     "sector_concentration": [
       {
+        "industry": "银行",
+        "pick_count": 5,
+        "unique_codes": 5,
+        "share_pct": 9.4
+      },
+      {
         "industry": "汽车",
         "pick_count": 4,
         "unique_codes": 4,
-        "share_pct": 8.0
-      },
-      {
-        "industry": "银行",
-        "pick_count": 4,
-        "unique_codes": 4,
-        "share_pct": 8.0
+        "share_pct": 7.5
       },
       {
         "industry": "电源设备",
         "pick_count": 3,
         "unique_codes": 3,
-        "share_pct": 6.0
+        "share_pct": 5.7
       },
       {
         "industry": "计算机软件",
         "pick_count": 3,
         "unique_codes": 3,
-        "share_pct": 6.0
+        "share_pct": 5.7
       },
       {
         "industry": "通用设备",
         "pick_count": 3,
         "unique_codes": 3,
-        "share_pct": 6.0
+        "share_pct": 5.7
       },
       {
         "industry": "专用设备",
         "pick_count": 2,
         "unique_codes": 2,
-        "share_pct": 4.0
+        "share_pct": 3.8
       },
       {
         "industry": "半导体",
         "pick_count": 2,
         "unique_codes": 2,
-        "share_pct": 4.0
+        "share_pct": 3.8
       },
       {
         "industry": "基本金属",
         "pick_count": 2,
         "unique_codes": 2,
-        "share_pct": 4.0
+        "share_pct": 3.8
       }
     ],
     "strategy_pattern_resonance": [
@@ -9306,41 +9595,45 @@
         "source": "pick_risk"
       },
       {
-        "code": "000001",
-        "name": "平安银行",
-        "severity": "medium",
-        "flags": [
-          "portfolio_sector_concentration:金融"
-        ],
-        "summary": "",
-        "source": "pick_risk"
-      },
-      {
-        "code": "000039",
-        "name": "中集集团",
-        "severity": "medium",
-        "flags": [
-          "rsi_overbought"
-        ],
-        "summary": "",
-        "source": "pick_risk"
-      },
-      {
         "code": "000951",
         "name": "中国重汽",
         "severity": "medium",
         "flags": [
+          "RSI偏热",
           "rsi_overbought"
         ],
         "summary": "",
         "source": "pick_risk"
       },
       {
-        "code": "002352",
-        "name": "顺丰控股",
+        "code": "600060",
+        "name": "海信视像",
         "severity": "medium",
         "flags": [
-          "rsi_overbought"
+          "rsi_overbought",
+          "历史新高"
+        ],
+        "summary": "",
+        "source": "pick_risk"
+      },
+      {
+        "code": "600256",
+        "name": "广汇能源",
+        "severity": "medium",
+        "flags": [
+          "rsi_overbought",
+          "大额担保"
+        ],
+        "summary": "",
+        "source": "pick_risk"
+      },
+      {
+        "code": "600428",
+        "name": "中远海特",
+        "severity": "medium",
+        "flags": [
+          "rsi_overbought",
+          "资本开支"
         ],
         "summary": "",
         "source": "pick_risk"
@@ -9350,20 +9643,20 @@
   "ai_brief": {
     "mode": "llm",
     "model": "gpt-6.3-astra",
-    "headline": "市场震荡偏强，上涨占比52.81%，连板高度止于3板，跨策略共识偏向低波与价值",
-    "regime_interpretation": "全市场成交12058.13亿元，上涨个股占比52.81%，涨跌幅中位数为0.15%，市场宽度略偏正向。非ST个股涨停63家、跌停13家，封板率71.59%，昨日涨停股平均上涨1.58%，短线情绪具备一定延续性，但最高连板仅3板，高度拓展有限。盘后快讯显示，低空宽带集群通信平台技术要求团体标准正式发布，万华化学烟台产业园乙烯二期装置恢复生产，分别构成产业标准与公司经营层面的潜在催化。",
-    "consensus_and_ai_edge": "东航物流、海信视像同时入选低波质量与稳健价值，跨策略共识集中于低波稳健及市值规模等因子。行业分布上，汽车、银行各占8%，并列居首。放量突破策略中，AI与规则版各入选5只，名单重合率100%，未体现增量筛选差异。截至12月16日的17至18个配对日样本中，四项策略仅蓝筹收益质量的AI版5日超额收益略高于规则版，领先0.0172个百分点，整体增量优势尚不明显。",
+    "headline": "A股震荡略偏强，上涨占比52.81%，连板高度止于3板，跨策略共识集中于低波与价值",
+    "regime_interpretation": "12月24日市场呈震荡格局，成交额12058.13亿元，上涨个股占52.81%，涨跌幅中位数为0.15%，市场宽度略偏正向。非ST股涨停63只、跌停13只，封板率71.59%，昨日涨停股平均上涨1.58%，但最高连板仅3板，短线情绪有一定延续性，高度仍受限。12月25日凌晨快讯显示，纳斯达克中国金龙指数涨幅超3%，构成盘后海外情绪催化，对次日A股风险偏好的影响尚待观察。",
+    "consensus_and_ai_edge": "东航物流、海信视像同时入选低波质量与稳健价值，前者仅获规则筛选，后者获规则与AI共同确认。行业分布以银行、汽车居前，分别占9.4%、7.5%。放量突破的AI与规则名单完全重合，蓝筹收益质量重合率仅42.9%。截至12月17日的18至19个配对交易日样本中，四项策略仅蓝筹收益质量的AI五日超额收益高于规则，领先0.0348个百分点，尚未体现稳定增益。",
     "risk_warnings": [
-      "大族激光近期披露控股股东部分股份解除质押及质押公告，创世纪披露全资子公司涉及诉讼的进展公告，两者均被标记为高风险。",
-      "放量突破策略候选集中于设备行业，板块持续热度不足，资金流处于冷却状态；创世纪的箱体突破仍属实验性形态，尚未形成正式形态确认。"
+      "大族激光近期披露股东股份解除质押及质押公告，创世纪披露全资子公司诉讼进展，两者均被标记为高风险；创世纪的箱体突破仍属实验性形态。",
+      "观测数据包虽与交易日期一致，但系统已标记为过期，策略名单、评分及事件信息的时效性有待核验。"
     ],
     "watch_points": [
-      "观察次日上涨个股占比及涨跌幅中位数能否高于52.81%和0.15%，结合成交额变化判断市场宽度是否进一步扩张。",
-      "跟踪最高连板能否突破3板、封板率能否维持在71.59%以上，以及前一日涨停股平均涨幅的变化，观察短线情绪延续性。"
+      "次日观察上涨占比能否维持在50%以上、涨跌幅中位数能否保持为正，以及成交额相对12058.13亿元的变化。",
+      "跟踪封板率相对71.59%的变化、最高连板能否突破3板及前一日涨停股平均涨跌幅，检验短线情绪延续性。"
     ],
     "disclaimer": "仅供量化研究与复盘观察，不构成投资建议。",
     "fallback_reason": null
   },
-  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-24)**\n> 盘面 **震荡**｜上涨 52.8% · 中位 +0.15%｜涨跌停 63/13（封板 71.6%）｜最高 3板 · 昨涨停 +1.58% · 成交 12,058亿\n**⚠️ 公告排雷预警（20检/2中）**\n- 002008 大族激光 [12-17·质押冻结]: 关于控股股东部分股份解除质押及质押的公告\n- 300083 创世纪 [12-17·诉讼风险]: 关于全资子公司涉及诉讼的进展公告\n**策略与 [AI]**：规则 10 组(50只) / [AI] 1 组(5只)，AI调仓 +0/-0（全市场仅3.4%量比达2，候选全部达标，适合精选放量突破。）\n**多策略共识(2)**：601156 东航物流(2策略)、600060 海信视像(2策略)\n**[AI] 简评**：市场震荡偏强，上涨占比52.81%，连板高度止于3板，跨策略共识偏向低波与价值\n**形态雷达**：双底突破(27只·观察期·联合OOS+0.44%：蔚蓝锂芯、百普赛斯)；仙人指路确认(4只·观察期·联合OOS+0.36%：宇信科技、伊之密)；20日线低波缩量回踩(44只·观察期·逆风：中国船舶、五粮液)\n**盘后要闻**：万华化学：烟台产业园乙烯二期装置恢复生产\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 579
+  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-24)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-24 落后于目标交易日 2026-12-25，仅供参考\n> 盘面 **震荡**｜上涨 52.8% · 中位 +0.15%｜涨跌停 63/13（封板 71.6%）｜最高 3板 · 昨涨停 +1.58% · 成交 12,058亿\n**⚠️ 公告排雷预警（20检/2中）**\n- 002008 大族激光 [12-17·质押冻结]: 关于控股股东部分股份解除质押及质押的公告\n- 300083 创世纪 [12-17·诉讼风险]: 关于全资子公司涉及诉讼的进展公告\n**策略与 [AI]**：规则 10 组(50只) / [AI] 3 组(15只)，AI调仓 +3/-3（候选池偏低估值大金融与高股息，整体成交充足但当日相对弱势，宜偏防守排序。）\n**多策略共识(2)**：601156 东航物流(2策略)、600060 海信视像(2策略)\n**[AI] 简评**：A股震荡略偏强，上涨占比52.81%，连板高度止于3板，跨策略共识集中于低波与价值\n**形态雷达**：双底突破(27只·观察期·联合OOS+0.44%：蔚蓝锂芯、百普赛斯)；仙人指路确认(4只·观察期·联合OOS+0.36%：宇信科技、伊之密)；20日线低波缩量回踩(44只·观察期·逆风：中国船舶、五粮液)\n**盘后要闻**：纳斯达克中国金龙指数涨幅超3%\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 640
 }
