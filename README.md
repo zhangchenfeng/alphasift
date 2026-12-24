@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-24T02:31:29+00:00 · 719 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-24T02:54:22+00:00 · 721 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -35,8 +35,8 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 | jp | 全球低估值 | 30 | 120 | -0.27% | 43% | 45 | -1.73% | 40% |
 | kr | 全球低估值 | 31 | 125 | +1.05% | 58% | 50 | +6.49% | 74% |
 | tw | 全球低估值 | 31 | 125 | +0.32% | 51% | 50 | +1.96% | 64% |
-| us | 全球低估值 | 29 | 119 | +0.26% | 47% | 45 | -0.41% | 49% |
-| us | US Momentum Quality | 29 | 116 | -0.38% | 50% | 45 | +0.07% | 44% |
+| us | 全球低估值 | 30 | 124 | +0.32% | 48% | 49 | -0.32% | 51% |
+| us | US Momentum Quality | 30 | 124 | -0.33% | 50% | 50 | -0.28% | 42% |
 
 ## Same-day risk control (CN, T+5)
 
@@ -68,6 +68,6 @@ Rules plus pre-model red flags use the original candidate pool. Only settled thr
   - cn quality_value: failed stale CN snapshot quote_date 2026-12-23 < 2026-12-24
   - cn shrink_pullback: failed stale CN snapshot quote_date 2026-12-23 < 2026-12-24
   - cn volume_breakout: failed stale CN snapshot quote_date 2026-12-23 < 2026-12-24
-- **us** finished 2026-12-22T22:34:36+00:00: 2/2 strategies ok
+- **us** finished 2026-12-24T02:53:59+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
