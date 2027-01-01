@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2027-01-01T03:06:13+00:00 · 825 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2027-01-01T18:30:21+00:00 · 826 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -30,11 +30,11 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 | cn | 缩量回踩 | 36 | 154 | +0.24% | 56% | 84 | +0.53% | 56% |
 | cn | 放量突破 [AI] | 18 | 61 | +0.21% | 44% | 6 | -3.80% | 67% |
 | cn | 放量突破 | 36 | 87 | -1.05% | 41% | 32 | +1.06% | 50% |
-| hk | 全球低估值 | 35 | 150 | +1.07% | 63% | 75 | +2.69% | 68% |
-| in | 全球低估值 | 35 | 150 | -0.48% | 41% | 75 | -2.19% | 25% |
+| hk | 全球低估值 | 35 | 150 | +1.07% | 63% | 80 | +2.76% | 69% |
+| in | 全球低估值 | 36 | 155 | -0.46% | 42% | 80 | -2.15% | 26% |
 | jp | 全球低估值 | 34 | 145 | +0.44% | 52% | 75 | +0.17% | 49% |
 | kr | 全球低估值 | 34 | 150 | +1.42% | 60% | 75 | +6.61% | 72% |
-| tw | 全球低估值 | 35 | 150 | +0.99% | 58% | 75 | +2.64% | 67% |
+| tw | 全球低估值 | 35 | 150 | +0.99% | 58% | 80 | +2.99% | 69% |
 | us | 全球低估值 | 35 | 150 | +0.28% | 48% | 75 | -0.26% | 51% |
 | us | US Momentum Quality | 35 | 150 | -0.38% | 49% | 75 | +0.17% | 49% |
 
@@ -57,7 +57,7 @@ Rules plus pre-model red flags use the original candidate pool. Only settled thr
 
 ## Latest session
 
-- **asia** finished 2026-12-31T18:13:36+00:00: 13/13 strategies ok (2 skipped)
+- **asia** finished 2027-01-01T18:28:52+00:00: 1/1 strategies ok (14 skipped)
 - **us** finished 2027-01-01T03:05:54+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
